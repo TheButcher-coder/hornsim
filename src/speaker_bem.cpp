@@ -3,7 +3,7 @@
 //
 
 #include "speaker_bem.h"
-#
+
 #include <ranges>
 
 speaker_bem::speaker_bem(const speaker_bem &) {}
