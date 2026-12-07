@@ -3,7 +3,7 @@
 //
 
 #include "speaker_bem.h"
-
+#
 #include <ranges>
 
 speaker_bem::speaker_bem(const speaker_bem &) {}
@@ -51,7 +51,7 @@ bool speaker_bem::load_mesh(std::string path) {
 }
 
 void speaker_bem::calc_area() {
-    for (int i=0; i<nodes_.size(); ++i) {
+    for (int i=0; i<tris_.size(); ++i) {
         const auto& a = nodes_[tris_[i][0]];
         const auto& b = nodes_[tris_[i][1]];
         const auto& c = nodes_[tris_[i][2]];
@@ -68,7 +68,7 @@ void speaker_bem::calc_area() {
 }
 
 void speaker_bem::calc_cog() {
-    for (int i=0; i<nodes_.size(); ++i) {
+    for (int i=0; i<tris_.size(); ++i) {
         const auto& a = nodes_[tris_[i][0]];
         const auto& b = nodes_[tris_[i][1]];
         const auto& c = nodes_[tris_[i][2]];
@@ -80,7 +80,7 @@ void speaker_bem::calc_cog() {
 }
 
 void speaker_bem::calc_norm() {
-    for (int i=0; i<nodes_.size(); ++i) {
+    for (int i=0; i<tris_.size(); ++i) {
         const auto& a = nodes_[tris_[i][0]];
         const auto& b = nodes_[tris_[i][1]];
         const auto& c = nodes_[tris_[i][2]];

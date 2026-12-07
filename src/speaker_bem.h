@@ -9,6 +9,7 @@
 #include <string>
 #include <vector>
 #include <mshio/mshio.h>
+#include <Eigen>
 #include "structs.h"
 
 #ifndef PROJ_SPEAKER_BEM_H
